@@ -1,0 +1,26 @@
+# 🏦 Sistema Bancário em Python
+
+Projeto desenvolvido como parte do **Bootcamp Suzano - Python Developer #2** da [DIO](https://www.dio.me/), com o objetivo de consolidar os fundamentos da linguagem Python através da criação de um sistema bancário simples via terminal.
+
+## 📌 Descrição
+
+Este sistema simula operações bancárias básicas como **depósito**, **saque** e **visualização de extrato**, respeitando regras reais de negócio. A aplicação é executada no terminal e utiliza apenas recursos nativos da linguagem Python.
+
+## 🚀 Funcionalidades
+
+- `Depósito`: aceita apenas valores positivos e registra no extrato.
+- `Saque`: limitado a 3 saques diários de até R$ 500,00 cada, com verificação de saldo.
+- `Extrato`: exibe todas as movimentações e o saldo atual.
+- `Menu interativo`: interface simples via terminal com opções claras.
+
+## 📖 Regras de Negócio
+
+- Máximo de **3 saques por dia**.
+- Valor máximo por saque: **R$ 500,00**.
+- Saques só são permitidos se houver saldo suficiente.
+- Todas as operações são registradas no extrato.
+
+## 🛠️ Tecnologias Utilizadas
+
+- **Python 3.x**
+- **Visual Studio Code (VS Code)** — editor de código utilizado no desenvolvimento
